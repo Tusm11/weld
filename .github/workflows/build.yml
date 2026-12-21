@@ -1,0 +1,39 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-msvc:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup MSVC
+        uses: ilammy/msvc-dev-cmd@v1
+
+      - name: Build
+        shell: cmd
+        run: build.bat
+
+      - name: Build + run tests
+        shell: cmd
+        run: tests\build_tests.bat
+
+      - name: Check binary size (<= 500KB)
+        shell: pwsh
+        run: |
+          $size = (Get-Item weld.exe).Length
+          Write-Host "weld.exe size: $size bytes"
+          if ($size -gt 512000) {
+            Write-Error "Binary exceeded 500KB budget"
+            exit 1
+          }
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: weld-msvc
+          path: weld.exe
