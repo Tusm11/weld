@@ -7,10 +7,9 @@ everything merged. One shortcut, no second thing to remember.
 
 ## The problem
 
-For example, you're on LeetCode. Your code fails. You want to paste the code AND the error into chat. Today that's two copies, two pastes, and half the page's nav junk in between. 
-Browser multi-select is unreliable, especially inside code editors like Monaco.
+For example, you're on LeetCode. Your code fails. You want to paste the code AND the error into chat. Today that's two copies, two pastes, and half the page's nav junk in between. Browser multi-select is unreliable, especially inside code editors like Monaco.
 
-weld sits in your tray. Double-tap Ctrl+C to tell it "I'm about to stack";
+"weld" sits in your tray. Double-tap Ctrl+C to tell it "I'm about to stack"; 
 after that, every Ctrl+C appends to an in-memory stack. The clipboard
 always holds the current merged version, so Ctrl+V pastes everything at
 once.
@@ -55,7 +54,7 @@ Run the unit tests:
 
     tests\build_tests.bat
 
-## Install
+## How to Install?
 
 No installer. Download `weld.exe`, put it wherever you want, double-click
 to run. It sits in the system tray.
@@ -64,7 +63,7 @@ Right-click the tray icon for:
 - **Start on boot** - toggles an `HKCU\Software\Microsoft\Windows\CurrentVersion\Run\weld` entry
 - **Quit**
 
-## Known limits (honest)
+## Honest known limits
 
 - **Plain text only.** Rich text and images are ignored by the stack.
   Merging formatted text across apps is a mess; weld deliberately
