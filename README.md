@@ -9,6 +9,8 @@ everything merged. One shortcut, no second thing to remember.
 
 For example, you're on LeetCode. Your code fails. You want to paste the code AND the error into chat. Today that's two copies, two pastes, and half the page's nav junk in between. Browser multi-select is unreliable, especially inside code editors like Monaco.
 
+[Note: I faced this problem personally, and that's how I got an idea to build a simple tool that could solve this specific problem. I hope this tool is helpful to other people or devs too.]
+
 "weld" sits in your tray. Double-tap Ctrl+C to tell it "I'm about to stack"; 
 after that, every Ctrl+C appends to an in-memory stack. The clipboard
 always holds the current merged version, so Ctrl+V pastes everything at
