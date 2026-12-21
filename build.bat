@@ -6,6 +6,8 @@ if "%VSINSTALLDIR%"=="" (
     exit /b 1
 )
 
+if not exist build mkdir build
+
 set CFLAGS=/nologo /W4 /O1 /Os /GL /MT /DUNICODE /D_UNICODE /DWIN32_LEAN_AND_MEAN
 set LDFLAGS=/link /LTCG /SUBSYSTEM:WINDOWS /OPT:REF /OPT:ICF user32.lib shell32.lib gdi32.lib advapi32.lib shcore.lib
 
