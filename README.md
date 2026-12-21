@@ -2,6 +2,8 @@
 
 A small Windows clipboard tool for devs.
 
+![demo](demo.gif)
+
 Press **Ctrl+C twice** to start stacking. Keep copying. **Ctrl+V** pastes
 everything merged. One shortcut, no second thing to remember.
 
